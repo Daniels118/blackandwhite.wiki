@@ -1,5 +1,3 @@
-# Finding the native functions in Black & White with IDA
-
 ## 1. Preface
 
 Native functions are stored in an array of struct. Each item contains the following fields:
