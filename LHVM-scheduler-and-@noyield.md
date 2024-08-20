@@ -1,4 +1,4 @@
-If you wonder what `//@noyeld` means, here is the explanation.
+If you wonder what `//@noyield` means, here is the explanation.
 
 The LHVM is a single-thread multi-task system. It can handle the execution of multiple tasks in parallel, each with its own context, but they share the same execution unit, so each task must suspend its execution from time to time in order to let other tasks run.
 
