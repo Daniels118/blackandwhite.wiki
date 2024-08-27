@@ -19,8 +19,20 @@ while i < 10
 end while
 ```
 
+## `@intmath(on|off)`
+_Available since version 0.10 b_
+
+Despite the LHVM is capable of doing both floating point and integer operations, the original CHL language only supported floating point arithmetics.
+This annotation allows to enable or disable the usage of integer arithmetics in a whole script, or in a section of code.
+The reason why int maths isn't just enabled everywhere is that the original scripts abused the lack of int maths to economize the use of a few parentheses (enabling int maths would change operator precedence in some cases).
+
+You can turn on int maths at script level by coding `@intmath(on)` on the line before `begin script`, or you can turn on at any point in the script after the `start` statement. If for some reason you want to disable int maths, just code a `@intmath(off)`.
+
+Int maths is always disabled at the end of a script, even if you don't explicitly set it to `off`.
+
+
 # String passing
-_(Will be available from version 0.9)_
+_Available since version 0.9_
 
 Immediate strings can now be assigned to variables or passed as parameters to scripts, and then be converted back to be used in statements which expect a string.
 
@@ -33,3 +45,16 @@ To use a variable in a statement which expects a string use the `string` operato
 ```pascal
 say string MyVar
 ```
+
+# Variadic functions
+_Available since version 0.10 b_
+
+Coming soon...
+
+# Char sequences
+
+Coming soon...
+
+# Packed strings
+
+Coming soon...
